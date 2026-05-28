@@ -12,15 +12,11 @@
 #include <queue>
 #include <vector>
 #include <iostream>
-#include "rga.h"
-#include "im2d.h"
-#include "RgaUtils.h"
 #include "rknn_api.h"
 #include "postprocess.h"
 #include "opencv2/core/core.hpp"
 #include "opencv2/imgcodecs.hpp"
 #include "opencv2/imgproc.hpp"
-#include "ThreadPool.hpp"
 using cv::Mat;
 using std::queue;
 using std::vector;
